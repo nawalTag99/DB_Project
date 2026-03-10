@@ -136,5 +136,5 @@ This project demonstrates:
 ---
 
 # Authors
- Nawal Salama
+ Nawal Salama,
  Rutendo Courtney Makoni
