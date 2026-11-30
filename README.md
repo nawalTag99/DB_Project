@@ -15,8 +15,9 @@ This project demonstrates the full database design process:
 
 ```
 .
-├── db_creation.sql        # Database schema creation and data loading
-├── queries.sql            # Analytical SQL queries
+├── sql/
+│   ├── db_creation.sql    # Database schema creation and data loading
+│   └── queries.sql        # Analytical SQL queries
 ├── EER_design.pdf         # EER diagram and design explanation
 ├── relational_scheme.pdf  # Relational schema representation
 ```
